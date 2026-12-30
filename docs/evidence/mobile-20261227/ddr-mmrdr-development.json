@@ -1,0 +1,42 @@
+{
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "verified_pair_rows": 2267,
+  "unique_ddr_rows": 2259,
+  "unique_mmrdr_rows": 2258,
+  "cross_split_pairs": 264,
+  "unique_linked_mmrdr_development_rows": 264,
+  "cross_split_grade_disagreement_pairs": 38,
+  "cross_split_binary_disagreement_pairs": 25,
+  "development_errors": [
+    {
+      "link": "linked",
+      "grade": "1",
+      "n": 26,
+      "errors": 11
+    },
+    {
+      "link": "linked",
+      "grade": "2",
+      "n": 62,
+      "errors": 14
+    },
+    {
+      "link": "unlinked",
+      "grade": "1",
+      "n": 108,
+      "errors": 48
+    },
+    {
+      "link": "unlinked",
+      "grade": "2",
+      "n": 137,
+      "errors": 35
+    }
+  ],
+  "limitations": [
+    "Pixel verification is heuristic; linked rows require manual review.",
+    "D6 was trained on the existing train split. Potential cross-split duplicates compromise independence.",
+    "Labels are unchanged. No locked-test data was opened."
+  ],
+  "test_evaluated": false
+}

@@ -1,0 +1,17 @@
+{
+  "black": {
+    "pytorch": 0.7080779671669006,
+    "onnx": 0.7080744504928589,
+    "tensor_sha256": "4ffdde8f9355812718dc7e88cd1bd2bb555c2116b32da783c585e51f2cfb2f1a"
+  },
+  "white": {
+    "pytorch": 0.7388019561767578,
+    "onnx": 0.7388080358505249,
+    "tensor_sha256": "8192f74a0f2801902e84fe255d232f12b6d13a0de5694754609036a429f0c5fc"
+  },
+  "rgb-ramp": {
+    "pytorch": 0.14197805523872375,
+    "onnx": 0.14197757840156555,
+    "tensor_sha256": "8eb831af3f8f2e159ba509555510a53105ecb4ff9b82e7f543c2d147902af0c6"
+  }
+}

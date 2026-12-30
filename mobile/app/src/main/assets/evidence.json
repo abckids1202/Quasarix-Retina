@@ -1,0 +1,32 @@
+{
+  "n": 6616,
+  "threshold": 0.5,
+  "accuracy": 0.9167170495767836,
+  "sensitivity": 0.7868550368550369,
+  "specificity": 0.9591018444266239,
+  "balanced_accuracy": 0.8729784406408304,
+  "roc_auc": 0.9563109940515715,
+  "confusion": {
+    "tp": 1281,
+    "tn": 4784,
+    "fp": 204,
+    "fn": 347
+  },
+  "split": "val",
+  "test_evaluated": false,
+  "checkpoint_sha256": "996305c63ebd57baa35dcb78c42e639f4241b8912301d3a54651c7b788992431",
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "grade1": {
+    "n": 565,
+    "fp": 126
+  },
+  "grade2": {
+    "n": 1103,
+    "tp": 788
+  },
+  "source_metrics_sha256": "dcfe098842c55105bc2cf7100bd1d49c4f285a344899c8b087baa22feb13ec0a",
+  "overlap_audit": {
+    "linked_development_rows": 264,
+    "audit_sha256": "8eb105b07a7e64ff0c69bacf3f5f16019a3fc97c2262dda562927ecee66ab58b"
+  }
+}

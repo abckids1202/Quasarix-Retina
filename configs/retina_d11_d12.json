@@ -1,0 +1,30 @@
+{
+  "version": "boundary-pilot-v1",
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "d6_checkpoint_sha256": "996305c63ebd57baa35dcb78c42e639f4241b8912301d3a54651c7b788992431",
+  "plan_sha256": "30555bfeb940475c436a650ca9292887267e32e3e8ca04f6a1c0f15639798779",
+  "seed": 42,
+  "train_rows": 2049,
+  "development_rows": 6616,
+  "batch": 2,
+  "accumulate": 4,
+  "workers": 1,
+  "precision": "fp32",
+  "head_lr": 0.0001,
+  "fine_lr": 0.00001,
+  "weight_decay": 0.0001,
+  "d11_sizes": [384, 512],
+  "d12_size": 384,
+  "d12_threshold_weights": [1, 2, 1, 1],
+  "calibration_specificity": 0.95,
+  "bootstrap_draws": 1000,
+  "promotion": {
+    "matched_grade2_gain_min": 0.02,
+    "matched_grade2_ci_lower_strictly_above": 0.0,
+    "auc_delta_min": 0.0,
+    "auc_ci_lower_min": -0.005,
+    "specificity_drop_max": 0.01,
+    "grade1_fpr_increase_max": 0.02,
+    "overall_error_increase_max": 0
+  }
+}

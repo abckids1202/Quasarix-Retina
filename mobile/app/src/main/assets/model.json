@@ -1,0 +1,40 @@
+{
+  "version": "D6-B1",
+  "checkpoint_sha256": "996305c63ebd57baa35dcb78c42e639f4241b8912301d3a54651c7b788992431",
+  "onnx_sha256": "123e475bd447cbde4aba58cf47f6dd49851521d4c6a5f3e504163f401001eda7",
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "input": {
+    "name": "image",
+    "shape": [
+      1,
+      3,
+      384,
+      384
+    ],
+    "dtype": "float32",
+    "color": "RGB",
+    "scale": "uint8 / 127.5 - 1",
+    "resize": "Pillow bilinear on prepared cache image"
+  },
+  "output": "sigmoid_score",
+  "threshold": 0.5,
+  "target": "grade 0-1 vs 2-4",
+  "calibrated": false,
+  "research_only": true,
+  "test_evaluated": false,
+  "parity_scope": "synthetic tensors only; image preprocessing/mobile parity pending",
+  "synthetic_pairs": [
+    {
+      "pytorch": 0.5139317512512207,
+      "onnx": 0.5139545202255249
+    },
+    {
+      "pytorch": 0.7080780267715454,
+      "onnx": 0.7080744504928589
+    },
+    {
+      "pytorch": 0.00036913310759700835,
+      "onnx": 0.00036907196044921875
+    }
+  ]
+}

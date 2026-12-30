@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "scope": "Pinned train/development metadata and development predictions only",
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "development_rows": 6616,
+  "grade2_false_negatives": 315,
+  "confusion_at_050": [
+    [
+      4784,
+      204
+    ],
+    [
+      347,
+      1281
+    ]
+  ],
+  "source_count": 10,
+  "training_rows": 56676,
+  "reserved_rows_aggregate": 6615,
+  "cold_index_ms": 455.95,
+  "dataset_summary_ms": 334.31,
+  "threshold_analysis_ms": 12.39,
+  "test_evaluated": false
+}

@@ -1,0 +1,288 @@
+{
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "native_index_sha256": "3ba6c75349057e2cb58ecf8ceb19cbf2e1e53159223557374bd98fd9fdb1ce00",
+  "scope": "Metadata-only inventory; native index references for train/development only.",
+  "indexed_outside_download_root": 0,
+  "folders": [
+    {
+      "name": "24328660",
+      "logical_bytes": 58435052,
+      "files": 4,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "A Multi-Class Retinal Fundus Image Dataset for Dee",
+      "logical_bytes": 3659964525,
+      "files": 1,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "Bangladesh Multi-Disease Retinal Dataset (BMRD)",
+      "logical_bytes": 736039539,
+      "files": 1821,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "DDR-dataset-master",
+      "logical_bytes": 3345,
+      "files": 2,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "DDR-extracted-full",
+      "logical_bytes": 15138566961,
+      "files": 18218,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "DDR-labels-only",
+      "logical_bytes": 286902,
+      "files": 3,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "DR-image-dataset-main",
+      "logical_bytes": 429309447,
+      "files": 603,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "DeepDRiD-1.1",
+      "logical_bytes": 1422064294,
+      "files": 2279,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "FGADR-gh-pages",
+      "logical_bytes": 2445970,
+      "files": 4,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "Fundus_FDR26",
+      "logical_bytes": 1731422397,
+      "files": 3000,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "Moredataset3",
+      "logical_bytes": 5293695100,
+      "files": 11047,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 2044,
+      "sources": {
+        "Moredataset3_Dataset2": 2044
+      }
+    },
+    {
+      "name": "Moredataset4",
+      "logical_bytes": 8515210980,
+      "files": 55598,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 9911,
+      "sources": {
+        "MMRDR_CFP": 9911
+      }
+    },
+    {
+      "name": "RetinaBench_audit_20261225",
+      "logical_bytes": 341450072,
+      "files": 58,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "RetinaBench_audit_preliminary.txt",
+      "logical_bytes": 1928,
+      "files": 1,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "aptos2019-blindness-detection",
+      "logical_bytes": 10234091303,
+      "files": 5620,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 3082,
+      "sources": {
+        "APTOS_2019": 3082
+      }
+    },
+    {
+      "name": "archive",
+      "logical_bytes": 459208239,
+      "files": 4,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 3521,
+      "sources": {
+        "archive_dr_unified_v2": 1705,
+        "archive_augmented_resized_V2": 1816
+      }
+    },
+    {
+      "name": "archive (1)",
+      "logical_bytes": 227413294,
+      "files": 3555,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 449,
+      "sources": {
+        "archive1_class_copy": 449
+      }
+    },
+    {
+      "name": "archive (2)",
+      "logical_bytes": 15740287,
+      "files": 30,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "archive (3)",
+      "logical_bytes": 7954325082,
+      "files": 70236,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 40536,
+      "sources": {
+        "EyePACS": 22496,
+        "EyePACS_cropped": 18040
+      }
+    },
+    {
+      "name": "archive1",
+      "logical_bytes": 49964,
+      "files": 2,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "metadata_classification_DR.xlsx",
+      "logical_bytes": 129085,
+      "files": 1,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "prepared_all_candidates",
+      "logical_bytes": 246544747,
+      "files": 7,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "prepared_for_training",
+      "logical_bytes": 9890260,
+      "files": 5,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "prepared_full_training_v1",
+      "logical_bytes": 155304081,
+      "files": 2,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "prepared_full_training_v2",
+      "logical_bytes": 398639375,
+      "files": 5,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "retinal-lesions-master",
+      "logical_bytes": 868352,
+      "files": 3,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "s41597-020-00755-0.pdf",
+      "logical_bytes": 2044955,
+      "files": 1,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "training_runs",
+      "logical_bytes": 89699644,
+      "files": 8,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    },
+    {
+      "name": "vessels_FDR26",
+      "logical_bytes": 115329398,
+      "files": 3000,
+      "reparse_entries_skipped": 0,
+      "scan_errors": 0,
+      "indexed_train_dev_raw_references": 0,
+      "sources": {}
+    }
+  ],
+  "limitations": [
+    "Logical size does not equal reclaimable space; hardlinks, cloud files and compression affect allocation.",
+    "Zero indexed references does not establish that a folder is unused by older runs or missing-lineage rows.",
+    "No image contents were opened or deleted. DDR and DeepDRiD lack complete native-index lineage."
+  ]
+}

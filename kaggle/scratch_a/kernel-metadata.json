@@ -1,0 +1,17 @@
+{
+  "id": "mathwithmatt/retina-scratch-a-384",
+  "title": "Retina Scratch A 384",
+  "code_file": "retina_scratch_A_384.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "false",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "mathwithmatt/retina-phase6-private"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,135 @@
+{
+  "decision": "NO_GO",
+  "gates": {
+    "matched_grade2_gain": false,
+    "matched_grade2_ci": false,
+    "auc_point": false,
+    "auc_ci": true,
+    "specificity": true,
+    "grade1_fpr": true,
+    "errors": false
+  },
+  "baseline": {
+    "n": 3274,
+    "threshold": 0.44977220892906195,
+    "accuracy": 0.9160048869883934,
+    "sensitivity": 0.8062360801781737,
+    "specificity": 0.9574915824915825,
+    "balanced_accuracy": 0.8818638313348781,
+    "roc_auc": 0.9597440627507442,
+    "tp": 724,
+    "tn": 2275,
+    "fp": 101,
+    "fn": 174,
+    "grade1_n": 281,
+    "grade1_fp": 62,
+    "grade1_fpr": 0.2206405693950178,
+    "grade2_n": 615,
+    "grade2_tp": 458,
+    "grade2_recall": 0.7447154471544716
+  },
+  "candidate": {
+    "n": 3274,
+    "threshold": 0.40395417809486395,
+    "accuracy": 0.9135613927916921,
+    "sensitivity": 0.7928730512249443,
+    "specificity": 0.9591750841750841,
+    "balanced_accuracy": 0.8760240677000142,
+    "roc_auc": 0.9595167525290019,
+    "tp": 712,
+    "tn": 2279,
+    "fp": 97,
+    "fn": 186,
+    "grade1_n": 281,
+    "grade1_fp": 64,
+    "grade1_fpr": 0.2277580071174377,
+    "grade2_n": 615,
+    "grade2_tp": 448,
+    "grade2_recall": 0.7284552845528456
+  },
+  "descriptive_matched": {
+    "baseline": {
+      "n": 3274,
+      "threshold": 0.40148133039474493,
+      "accuracy": 0.9144777031154551,
+      "sensitivity": 0.8195991091314031,
+      "specificity": 0.9503367003367004,
+      "balanced_accuracy": 0.8849679047340517,
+      "roc_auc": 0.9597440627507442,
+      "tp": 736,
+      "tn": 2258,
+      "fp": 118,
+      "fn": 162,
+      "grade1_n": 281,
+      "grade1_fp": 68,
+      "grade1_fpr": 0.24199288256227758,
+      "grade2_n": 615,
+      "grade2_tp": 470,
+      "grade2_recall": 0.7642276422764228
+    },
+    "candidate": {
+      "n": 3274,
+      "threshold": 0.32986524701118475,
+      "accuracy": 0.9141722663408675,
+      "sensitivity": 0.8184855233853007,
+      "specificity": 0.9503367003367004,
+      "balanced_accuracy": 0.8844111118610005,
+      "roc_auc": 0.9595167525290019,
+      "tp": 735,
+      "tn": 2258,
+      "fp": 118,
+      "fn": 163,
+      "grade1_n": 281,
+      "grade1_fp": 71,
+      "grade1_fpr": 0.2526690391459075,
+      "grade2_n": 615,
+      "grade2_tp": 468,
+      "grade2_recall": 0.7609756097560976
+    }
+  },
+  "delta": {
+    "matched_grade2_recall": -0.003252032520325243,
+    "roc_auc": -0.00022731022174227178,
+    "specificity": 0.0016835016835016203,
+    "grade1_fpr": 0.007117437722419906,
+    "errors": 8
+  },
+  "paired_group_bootstrap_95": {
+    "matched_grade2_recall": [
+      -0.027744727465331263,
+      0.01129924588052165
+    ],
+    "roc_auc": [
+      -0.0011653356926604158,
+      0.0006259305813263113
+    ],
+    "accuracy": [
+      -0.005580229611993587,
+      0.0006039426227705591
+    ],
+    "specificity": [
+      -0.001301803234335089,
+      0.0049140552417897086
+    ],
+    "grade1_fpr": [
+      -0.008197282730743329,
+      0.02597684923771881
+    ]
+  },
+  "valid_draws": 1000,
+  "errors_corrected": 10,
+  "errors_introduced": 18,
+  "baseline_errors": 275,
+  "candidate_errors": 283,
+  "calibration_n": 3342,
+  "check_n": 3274,
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "baseline_sha256": "295d8a6873d23d9ac34b28b25e4f97185f44c60d8ecfa4abb9de1da0d675699b",
+  "candidate_sha256": "3caa9cecc0999e01a52fe9c3b4c8fe9ddbb66aa63e657d6a0eacdc38328be617",
+  "test_evaluated": false,
+  "limitations": [
+    "Retrospective development check and fixed calibration thresholds.",
+    "Matched-specificity thresholds use check labels for analysis only; bootstrap re-estimates them.",
+    "Known-group bootstrap omits unknown patient links, model selection and external shift."
+  ]
+}

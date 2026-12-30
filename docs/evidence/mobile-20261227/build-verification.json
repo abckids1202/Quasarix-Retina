@@ -1,0 +1,11 @@
+{
+  "apk_sha256": "ea5c20824b021d40e846a2765f00552d84b994571362248a241b691c0e9e96cc",
+  "apk_bytes": 90221461,
+  "package": "com.retinabench.demo",
+  "version": "0.2-research",
+  "declared_permission_dump": "package: com.retinabench.demo",
+  "lint_summary": "0 errors, 2 warnings",
+  "emulator_wifi_on": "0",
+  "emulator_mobile_data": "0",
+  "physical_device_tested": false
+}

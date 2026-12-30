@@ -1,0 +1,18 @@
+{
+  "id": "mathwithmatt/retina-cnn-a-384-session5",
+  "title": "Retina CNN a 384 Session 5",
+  "code_file": "retina_A_resume4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "false",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "mathwithmatt/retina-phase6-private",
+    "mathwithmatt/retina-scratch-a-384-resume-4"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

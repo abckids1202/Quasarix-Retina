@@ -1,0 +1,11 @@
+{
+  "version": "e1-source-balanced-pilot-v1",
+  "boundary_config": "retina_d11_d12.json",
+  "size": 384,
+  "source_weight_power": 0.5,
+  "source_weight_min": 0.5,
+  "source_weight_max": 2.0,
+  "objective": "source_weighted_binary_cross_entropy",
+  "control": "d11-fine-384-v1",
+  "promotion_config": "retina_d11_d12.json"
+}

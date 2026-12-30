@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "scope": "Recomputed saved reused-development predictions; no test access",
+  "n": 6616,
+  "confusion": [
+    [
+      4784,
+      204
+    ],
+    [
+      347,
+      1281
+    ]
+  ],
+  "accuracy": 0.9167170495767836,
+  "roc_auc": 0.9563113019157525,
+  "average_precision": 0.9045055971606697,
+  "brier": 0.06280309949287871,
+  "onnx_sha256": "123e475bd447cbde4aba58cf47f6dd49851521d4c6a5f3e504163f401001eda7",
+  "checkpoint_sha256": "996305c63ebd57baa35dcb78c42e639f4241b8912301d3a54651c7b788992431",
+  "test_evaluated": false
+}

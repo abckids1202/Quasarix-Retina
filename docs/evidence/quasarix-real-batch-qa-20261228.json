@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "role": "reused_development",
+  "n": 10,
+  "grade_counts": {
+    "0": 2,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2
+  },
+  "sources": [
+    "APTOS_2019",
+    "EyePACS"
+  ],
+  "max_saved_score_delta": 0.0,
+  "confusion": [
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "accuracy": 0.8,
+  "model_sha256": "123e475bd447cbde4aba58cf47f6dd49851521d4c6a5f3e504163f401001eda7",
+  "test_evaluated": false,
+  "scope": "Small development parity check; not independent validation"
+}

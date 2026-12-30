@@ -1,0 +1,18 @@
+{
+  "id": "mathwithmatt/retina-cnn-b-512-session5",
+  "title": "Retina CNN b 512 Session 5",
+  "code_file": "retina_B_resume4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "false",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "mathwithmatt/retina-phase6-private",
+    "mathwithmatt/retina-scratch-b-512-resume-4"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

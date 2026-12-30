@@ -1,0 +1,31 @@
+{
+  "scope": "Four open illustrations; no locked test or clinical evaluation",
+  "onnx_sha256": "123e475bd447cbde4aba58cf47f6dd49851521d4c6a5f3e504163f401001eda7",
+  "cold_load_ms": 116.9648999994024,
+  "warm_runs": 20,
+  "median_ms": 40.53190000013274,
+  "p95_ms": 44.94747000026109,
+  "cases": [
+    {
+      "illustration": "normal",
+      "tensor_sha256": "c4adbfeaea89132ffc1aeeb50cc1f5c6b74748ce3460580959122f055e5afb2c",
+      "absolute_score_difference_from_saved_pytorch": 1.6577541828155518e-07
+    },
+    {
+      "illustration": "background",
+      "tensor_sha256": "c25bc21883aea63825f4643759b23352ab7b3d40feffa57ce48485bf65abcad4",
+      "absolute_score_difference_from_saved_pytorch": 2.300739288330078e-05
+    },
+    {
+      "illustration": "lesions",
+      "tensor_sha256": "4399c5c9b8489ef33a291d7ed3644f7d7ab54b574a043ae072944ecb8e6dc625",
+      "absolute_score_difference_from_saved_pytorch": 4.172325134277344e-07
+    },
+    {
+      "illustration": "proliferative",
+      "tensor_sha256": "be1a9dcec01e89dfe3761ab33dd57fc5775af393fb0420f1380a1f049b85de32",
+      "absolute_score_difference_from_saved_pytorch": 2.2649765014648438e-06
+    }
+  ],
+  "status": "passed"
+}

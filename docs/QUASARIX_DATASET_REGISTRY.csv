@@ -1,0 +1,6 @@
+source,role,status,permission_evidence,limitations
+Bundled open illustrations,demo,approved for illustration,../docs/MOBILE_CASE_LICENSES.md,No verified numerical grades
+Pinned binary-v2 development,development,reused local benchmark,existing source-specific records,Known potential cross-source overlap
+Reserved binary-v2 test,locked,excluded,existing source-specific records,No inference or tuning authorized
+User-supplied external candidates,candidate_external,unverified,operator must verify,Independent lineage and grading require audit
+

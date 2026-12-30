@@ -1,0 +1,128 @@
+{
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "scope": "train/val only; standardized cache",
+  "source_counts": {
+    "DDR_official_train": 3383,
+    "MMRDR_CFP": 9911
+  },
+  "grade_counts": [
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": "0",
+      "n": 1592
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": "1",
+      "n": 179
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": "2",
+      "n": 1274
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": "3",
+      "n": 73
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": "4",
+      "n": 265
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": "0",
+      "n": 5163
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": "1",
+      "n": 1033
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": "2",
+      "n": 1573
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": "3",
+      "n": 482
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": "4",
+      "n": 543
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": "0",
+      "n": 660
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": "1",
+      "n": 134
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": "2",
+      "n": 199
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": "3",
+      "n": 57
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": "4",
+      "n": 67
+    }
+  ],
+  "pair_counts": {
+    "hash_candidate_pairs": 2535,
+    "verified_pairs": 2267,
+    "exact_cache_pairs": 0,
+    "cross_split_pairs": 264,
+    "grade_disagreement_pairs": 333,
+    "binary_disagreement_pairs": 207,
+    "rejected_pixel_pairs": 268,
+    "grade_1_or_2_involved_pairs": 912
+  },
+  "grade_1_2_disagreement_pairs": {
+    "1 vs 0": 71,
+    "2 vs 1": 168,
+    "2 vs 0": 36,
+    "2 vs 3": 29,
+    "3 vs 2": 4,
+    "1 vs 2": 1,
+    "2 vs 4": 5,
+    "4 vs 1": 1
+  },
+  "method": "64-bit pHash <=2, 8 orientations, cropped grayscale SSIM >=0.97 and RMSE <=0.06 or exact cache SHA",
+  "limitations": [
+    "Heuristic matching can miss re-registered or differently cropped shared images.",
+    "Pixel similarity is not clinical label adjudication. No labels changed.",
+    "DDR has no development rows in this manifest; patient identity and original raw lineage remain incomplete.",
+    "Counts are pairs, not unique patients or images. Locked test was not opened."
+  ],
+  "test_evaluated": false
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "Four permission-cleared illustrations only; no locked test",
+  "checkpoint_sha256": "996305c63ebd57baa35dcb78c42e639f4241b8912301d3a54651c7b788992431",
+  "onnx_sha256": "123e475bd447cbde4aba58cf47f6dd49851521d4c6a5f3e504163f401001eda7",
+  "architecture": "EfficientNet-B0, one logit, sigmoid",
+  "preprocess": "RGB, Pillow bilinear 384, scale 127.5 then embedded ImageNet normalization",
+  "max_onnx_pytorch_delta": 2.288818359375e-05,
+  "max_pytorch_batch_single_delta": 1.1920928955078125e-07,
+  "max_onnx_repeat_delta": 0.0,
+  "pytorch_cpu_batch4": {
+    "median_ms": 261.26125000882894,
+    "p95_ms": 285.9006250044331,
+    "repetitions": 8
+  },
+  "onnx_cpu_sequential4_including_preprocess": {
+    "median_ms": 135.94484998611733,
+    "p95_ms": 151.16796999354847,
+    "repetitions": 8
+  },
+  "onnx_images_per_second": 29.423696450497975,
+  "gpu_pytorch": {
+    "available": true,
+    "name": "NVIDIA GeForce GTX 1650",
+    "max_score_delta": 3.5762786865234375e-07,
+    "timing_batch4": {
+      "median_ms": 24.47150001535192,
+      "p95_ms": 24.86038499919232,
+      "repetitions": 8
+    },
+    "peak_allocated_mib": 160.9052734375
+  },
+  "process_rss_mib_end": null,
+  "status": "passed",
+  "limitations": "GPU timing excludes input transfer; CPU ONNX includes preprocessing. RSS is a final snapshot, not peak."
+}

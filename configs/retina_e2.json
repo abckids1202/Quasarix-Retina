@@ -1,0 +1,11 @@
+{
+  "version": "e2-boundary-ranking-v1",
+  "size": 384,
+  "rank_weight": 0.25,
+  "seed": 42,
+  "batch": 2,
+  "accumulate": 4,
+  "precision": "fp32",
+  "epochs": 1,
+  "pair_rule": "same_source_grade1_grade2_distinct_known_groups"
+}

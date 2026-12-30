@@ -1,0 +1,131 @@
+{
+  "scope": "Reused development; same manifest and threshold, differing training budgets",
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "test_evaluated": false,
+  "experiments": [
+    {
+      "id": "D6",
+      "description": "EfficientNet-B0 \u00b7 unweighted BCE",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9167170495767836,
+      "sensitivity": 0.7868550368550369,
+      "specificity": 0.9591018444266239,
+      "roc_auc": 0.9563109940515715,
+      "balanced_accuracy": 0.8729784406408304,
+      "artifact": "binary-d6-b1-e6-h1-m4-a4-p3-seed42",
+      "artifact_sha256": "e19031e644e278bdb5eb99f6a0a6f8b64fb480c64f7f9dd2238371da74f64e86",
+      "config_sha256": "c1b787ae1aa403cbc61e86cd6d0db0b4b124857d5a44aacb8600eac7f5a12c1c"
+    },
+    {
+      "id": "D7",
+      "description": "Weighted binary loss",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9135429262394196,
+      "sensitivity": 0.8261670761670762,
+      "specificity": 0.9420609462710505,
+      "roc_auc": 0.956358651426815,
+      "balanced_accuracy": 0.8841140112190633,
+      "artifact": "binary-d7-weighted-e2-h1-m4-a4-p3-seed42",
+      "artifact_sha256": "200566f728f732b22c6b452451205a1365b236150bd3bc5c9e19230c056a92ba",
+      "config_sha256": "22c5b7bbaf8fdef83e88170fcbddb17c4b0a5c2d1bf1499e88ceaca7c09b1506"
+    },
+    {
+      "id": "D8",
+      "description": "Boundary sampling",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9162636033857315,
+      "sensitivity": 0.8200245700245701,
+      "specificity": 0.9476744186046512,
+      "roc_auc": 0.9552887618244473,
+      "balanced_accuracy": 0.8838494943146107,
+      "artifact": "binary-d8-boundary-full-e1-v1",
+      "artifact_sha256": "17959ce456ce5835f6b9f5a57996d5d2818d4bbc48bc1f3a3ab0957bb8dc1717",
+      "config_sha256": null
+    },
+    {
+      "id": "D9b",
+      "description": "Frozen DINOv2 probe",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.8539903264812576,
+      "sensitivity": 0.6369778869778869,
+      "specificity": 0.9248195669607057,
+      "roc_auc": 0.8662145414350707,
+      "balanced_accuracy": 0.7808987269692963,
+      "artifact": "binary-d9b-dino-pilot-v1",
+      "artifact_sha256": "0e202801143a7d1b7219ac0ecb00d744d4d8058796376f7cbcdd127ac924600e",
+      "config_sha256": null
+    },
+    {
+      "id": "D9c",
+      "description": "Full-frame DINOv2 probe",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.8449214026602176,
+      "sensitivity": 0.6136363636363636,
+      "specificity": 0.9204089815557338,
+      "roc_auc": 0.8579697539450948,
+      "balanced_accuracy": 0.7670226725960487,
+      "artifact": "binary-d9c-full-frame-v1",
+      "artifact_sha256": "bd8fd41197429fe4f1cf66f7a2ac64c2d2d6c6eb0aa9456e4ae6868eaa6c7bc1",
+      "config_sha256": null
+    },
+    {
+      "id": "D12",
+      "description": "Ordinal boundary head",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9162636033857315,
+      "sensitivity": 0.7628992628992629,
+      "specificity": 0.9663191659983962,
+      "roc_auc": 0.9557566538069746,
+      "balanced_accuracy": 0.8646092144488295,
+      "artifact": "d12-ordinal-384-pilot-v1",
+      "artifact_sha256": "d98aa1a1ffb1758b47f5c7e0386080fc4889f35aa42a54d5f51943e00aa4ec6b",
+      "config_sha256": null
+    },
+    {
+      "id": "E2",
+      "description": "Boundary ranking",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9161124546553809,
+      "sensitivity": 0.8163390663390664,
+      "specificity": 0.9486768243785084,
+      "roc_auc": 0.956083174557513,
+      "balanced_accuracy": 0.8825079453587874,
+      "artifact": "e2-boundary-rank-pilot-v1",
+      "artifact_sha256": "e08d1a2251abe7ccdcd79c4719ae12ed64d8bfa2c1b1d60225d9d3aaf8c88d28",
+      "config_sha256": null
+    }
+  ],
+  "d6_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.23190966042173936,
+      "val_auc": 0.9563109940515715,
+      "val_accuracy": 0.9167170495767836
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.18734206415634483,
+      "val_auc": 0.9549730163202497,
+      "val_accuracy": 0.9149032648125756
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.18118172195351648,
+      "val_auc": 0.9547650232794579,
+      "val_accuracy": 0.9161124546553809
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.18579408267498587,
+      "val_auc": 0.95552877274008,
+      "val_accuracy": 0.9158101571946796
+    }
+  ]
+}

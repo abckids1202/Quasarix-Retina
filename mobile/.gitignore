@@ -1,0 +1,16 @@
+.gradle/
+build/
+app/build/
+local.properties
+.export-deps/
+app/src/main/assets/*.onnx
+app/src/main/assets/model.json
+app/src/main/assets/cases/
+!app/src/main/assets/cases/
+app/src/main/assets/cases/*
+!app/src/main/assets/cases/index.json
+!app/src/main/assets/cases/normal.png
+!app/src/main/assets/cases/background.png
+!app/src/main/assets/cases/lesions.png
+!app/src/main/assets/cases/proliferative.png
+!app/src/main/assets/model.json

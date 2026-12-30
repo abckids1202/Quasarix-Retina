@@ -1,0 +1,38 @@
+{
+  "serial_type": "emulator",
+  "model": "sdk_gphone64_x86_64",
+  "android": "16",
+  "parity_status": "3 RGB vectors passed \u00b7 max |\u0394| 0.000005\nInvalid dimensions rejected\nMean ONNX run 220.4 ms (this device, 3 runs)",
+  "case_results": [
+    {
+      "case_index": 1,
+      "parity_passed": true,
+      "timing_text": "ONNX run 853.3 ms \u00b7 image parity passed"
+    },
+    {
+      "case_index": 2,
+      "parity_passed": true,
+      "timing_text": "ONNX run 409.8 ms \u00b7 image parity passed"
+    },
+    {
+      "case_index": 3,
+      "parity_passed": true,
+      "timing_text": "ONNX run 885.6 ms \u00b7 image parity passed"
+    },
+    {
+      "case_index": 4,
+      "parity_passed": true,
+      "timing_text": "ONNX run 535.3 ms \u00b7 image parity passed"
+    }
+  ],
+  "checks": [
+    "gallery",
+    "all bundled local inferences and case parity",
+    "reference reveal",
+    "zoom",
+    "evidence",
+    "RGB parity",
+    "invalid dimensions"
+  ],
+  "network_settings_changed": false
+}
