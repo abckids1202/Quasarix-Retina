@@ -1,0 +1,1009 @@
+{
+  "schema": 1,
+  "role": "reused_development",
+  "model": "D6-B1",
+  "frozen_threshold": 0.5,
+  "test_evaluated": false,
+  "source_report_sha256": "969ab8a5a08cd95c633eb139d820cd5b732d1145ab644aba8520755e5c2ee05f",
+  "prediction_file_sha256": "e7b6349bd9108ff051dcbe9cb78a4fdc7c4d9d76296b65838dfacc915b3cd87b",
+  "model_sha256": "123e475bd447cbde4aba58cf47f6dd49851521d4c6a5f3e504163f401001eda7",
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "counts": {
+    "train": 56676,
+    "development": 6616,
+    "reserved": 6615
+  },
+  "metrics": {
+    "accuracy": 0.9167170495767836,
+    "sensitivity": 0.7868550368550369,
+    "specificity": 0.9591018444266239,
+    "balanced_accuracy": 0.8729784406408304,
+    "precision": 0.8626262626262626,
+    "f1": 0.8230003212335368,
+    "roc_auc": 0.9563113019157525,
+    "majority_baseline": 0.7539298669891172
+  },
+  "thresholds": [
+    {
+      "threshold": 0.0,
+      "confusion": [
+        [
+          0,
+          4988
+        ],
+        [
+          0,
+          1628
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 4423
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 565
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 0
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 0
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "threshold": 0.05,
+      "confusion": [
+        [
+          3532,
+          1456
+        ],
+        [
+          65,
+          1563
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 1104
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 352
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 60
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 3
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 2
+        }
+      ]
+    },
+    {
+      "threshold": 0.1,
+      "confusion": [
+        [
+          4168,
+          820
+        ],
+        [
+          128,
+          1500
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 548
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 272
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 118
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 7
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 3
+        }
+      ]
+    },
+    {
+      "threshold": 0.15,
+      "confusion": [
+        [
+          4385,
+          603
+        ],
+        [
+          157,
+          1471
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 367
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 236
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 145
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 8
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 4
+        }
+      ]
+    },
+    {
+      "threshold": 0.2,
+      "confusion": [
+        [
+          4506,
+          482
+        ],
+        [
+          191,
+          1437
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 265
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 217
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 177
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 9
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 5
+        }
+      ]
+    },
+    {
+      "threshold": 0.25,
+      "confusion": [
+        [
+          4582,
+          406
+        ],
+        [
+          222,
+          1406
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 209
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 197
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 206
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 11
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 5
+        }
+      ]
+    },
+    {
+      "threshold": 0.3,
+      "confusion": [
+        [
+          4636,
+          352
+        ],
+        [
+          251,
+          1377
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 171
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 181
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 232
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 12
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 7
+        }
+      ]
+    },
+    {
+      "threshold": 0.35,
+      "confusion": [
+        [
+          4673,
+          315
+        ],
+        [
+          273,
+          1355
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 147
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 168
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 252
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 14
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 7
+        }
+      ]
+    },
+    {
+      "threshold": 0.4,
+      "confusion": [
+        [
+          4717,
+          271
+        ],
+        [
+          292,
+          1336
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 115
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 156
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 267
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 15
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 10
+        }
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "confusion": [
+        [
+          4758,
+          230
+        ],
+        [
+          318,
+          1310
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 90
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 140
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 291
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 17
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 10
+        }
+      ]
+    },
+    {
+      "threshold": 0.5,
+      "confusion": [
+        [
+          4784,
+          204
+        ],
+        [
+          347,
+          1281
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 78
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 126
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 315
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 20
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 12
+        }
+      ]
+    },
+    {
+      "threshold": 0.55,
+      "confusion": [
+        [
+          4805,
+          183
+        ],
+        [
+          368,
+          1260
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 68
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 115
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 332
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 21
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 15
+        }
+      ]
+    },
+    {
+      "threshold": 0.6,
+      "confusion": [
+        [
+          4834,
+          154
+        ],
+        [
+          401,
+          1227
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 53
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 101
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 360
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 22
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 19
+        }
+      ]
+    },
+    {
+      "threshold": 0.65,
+      "confusion": [
+        [
+          4857,
+          131
+        ],
+        [
+          434,
+          1194
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 43
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 88
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 392
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 22
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 20
+        }
+      ]
+    },
+    {
+      "threshold": 0.7,
+      "confusion": [
+        [
+          4871,
+          117
+        ],
+        [
+          470,
+          1158
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 35
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 82
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 426
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 23
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 21
+        }
+      ]
+    },
+    {
+      "threshold": 0.75,
+      "confusion": [
+        [
+          4886,
+          102
+        ],
+        [
+          502,
+          1126
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 26
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 76
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 451
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 25
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 26
+        }
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "confusion": [
+        [
+          4912,
+          76
+        ],
+        [
+          553,
+          1075
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 19
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 57
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 497
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 26
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 30
+        }
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "confusion": [
+        [
+          4936,
+          52
+        ],
+        [
+          614,
+          1014
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 11
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 41
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 546
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 29
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 39
+        }
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "confusion": [
+        [
+          4951,
+          37
+        ],
+        [
+          728,
+          900
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 8
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 29
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 628
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 39
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 61
+        }
+      ]
+    },
+    {
+      "threshold": 0.95,
+      "confusion": [
+        [
+          4972,
+          16
+        ],
+        [
+          962,
+          666
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 4
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 12
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 767
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 80
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 115
+        }
+      ]
+    },
+    {
+      "threshold": 1.0,
+      "confusion": [
+        [
+          4988,
+          0
+        ],
+        [
+          1628,
+          0
+        ]
+      ],
+      "grades": [
+        {
+          "grade": 0,
+          "n": 4423,
+          "errors": 0
+        },
+        {
+          "grade": 1,
+          "n": 565,
+          "errors": 0
+        },
+        {
+          "grade": 2,
+          "n": 1103,
+          "errors": 1103
+        },
+        {
+          "grade": 3,
+          "n": 248,
+          "errors": 248
+        },
+        {
+          "grade": 4,
+          "n": 277,
+          "errors": 277
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "D6",
+      "description": "EfficientNet-B0 \u00b7 unweighted BCE",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9167170495767836,
+      "sensitivity": 0.7868550368550369,
+      "specificity": 0.9591018444266239,
+      "balanced_accuracy": 0.8729784406408304,
+      "roc_auc": 0.9563109940515715
+    },
+    {
+      "id": "D7",
+      "description": "Weighted binary loss",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9135429262394196,
+      "sensitivity": 0.8261670761670762,
+      "specificity": 0.9420609462710505,
+      "balanced_accuracy": 0.8841140112190633,
+      "roc_auc": 0.956358651426815
+    },
+    {
+      "id": "D8",
+      "description": "Boundary sampling",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9162636033857315,
+      "sensitivity": 0.8200245700245701,
+      "specificity": 0.9476744186046512,
+      "balanced_accuracy": 0.8838494943146107,
+      "roc_auc": 0.9552887618244473
+    },
+    {
+      "id": "D9b",
+      "description": "Frozen DINOv2 probe",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.8539903264812576,
+      "sensitivity": 0.6369778869778869,
+      "specificity": 0.9248195669607057,
+      "balanced_accuracy": 0.7808987269692963,
+      "roc_auc": 0.8662145414350707
+    },
+    {
+      "id": "D9c",
+      "description": "Full-frame DINOv2 probe",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.8449214026602176,
+      "sensitivity": 0.6136363636363636,
+      "specificity": 0.9204089815557338,
+      "balanced_accuracy": 0.7670226725960487,
+      "roc_auc": 0.8579697539450948
+    },
+    {
+      "id": "D12",
+      "description": "Ordinal boundary head",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9162636033857315,
+      "sensitivity": 0.7628992628992629,
+      "specificity": 0.9663191659983962,
+      "balanced_accuracy": 0.8646092144488295,
+      "roc_auc": 0.9557566538069746
+    },
+    {
+      "id": "E2",
+      "description": "Boundary ranking",
+      "n": 6616,
+      "threshold": 0.5,
+      "accuracy": 0.9161124546553809,
+      "sensitivity": 0.8163390663390664,
+      "specificity": 0.9486768243785084,
+      "balanced_accuracy": 0.8825079453587874,
+      "roc_auc": 0.956083174557513
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "normal",
+      "file": "normal.png",
+      "sha256": "2f330e2160f648a760f35640cdaa320c57436abc2f0758e92da6390f6afa206a",
+      "reference_description": "Normal retina, per source caption",
+      "license": "Public domain",
+      "license_url": "https://www.cancer.gov/policies/copyright-reuse",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fundus_photograph-normal_retina_EDA06.JPG",
+      "attribution": "National Eye Institute, NIH \u00b7 EDA06",
+      "changes": "Cropped, contrast adjusted, resized and converted to PNG.",
+      "onnx_score": 0.00424543023109436
+    },
+    {
+      "id": "background",
+      "file": "background.png",
+      "sha256": "b0de36f15cb80214cc6e5831ce627ea8ebefea4e2b6f8f409515dcb6b5df7750",
+      "reference_description": "Background retinopathy, per source caption",
+      "license": "Public domain",
+      "license_url": "https://www.cancer.gov/policies/copyright-reuse",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fundus_retinopathy_EDA03.JPG",
+      "attribution": "National Eye Institute, NIH \u00b7 EDA03",
+      "changes": "Cropped, contrast adjusted, resized and converted to PNG.",
+      "onnx_score": 0.8059122562408447
+    },
+    {
+      "id": "lesions",
+      "file": "lesions.png",
+      "sha256": "e2415c74f75f7eb10a1fd1185484ca41df7cacd7775081bb7d389bb5afdbe14e",
+      "reference_description": "Diabetic retinopathy, per source caption",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png",
+      "attribution": "Shaofeng Hao et al., PLOS ONE (2022), Fig. 1",
+      "changes": "Cropped, contrast adjusted, resized and converted to PNG.",
+      "onnx_score": 0.9086935520172119
+    },
+    {
+      "id": "proliferative",
+      "file": "proliferative.png",
+      "sha256": "74b5644f2652fe4d25904b84c3d9aa908008b9f89fa8ccc6c876ffa69d4854a3",
+      "reference_description": "Proliferative retinopathy, per source caption",
+      "license": "Public domain",
+      "license_url": "https://www.cancer.gov/policies/copyright-reuse",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fundus_Proliferative_retinopathy_EDA01.JPG",
+      "attribution": "National Eye Institute, NIH \u00b7 EDA01",
+      "changes": "Cropped, contrast adjusted, resized and converted to PNG.",
+      "onnx_score": 0.9616055488586426
+    }
+  ],
+  "overlap": {
+    "status": "available",
+    "candidates": 264,
+    "label_disagreements": 25,
+    "scope": "Heuristic MMRDR-development versus DDR-training candidates, not confirmed duplicates or patient matches."
+  },
+  "limitations": [
+    "Reused development cohort, not an independent test.",
+    "Patient and source overlap remain unresolved.",
+    "Scores are not calibrated probabilities; numeric reference grades are not available for public illustrations.",
+    "Not a diagnostic or clinical screening device; no personal image uploads."
+  ]
+}

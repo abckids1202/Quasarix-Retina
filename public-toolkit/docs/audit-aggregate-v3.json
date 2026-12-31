@@ -1,0 +1,929 @@
+{
+  "manifest_sha256": "e6368b68cbd2f88b89ef783a1a18c098af2595efa81f61f97d1581b97f6a2fc2",
+  "columns": [
+    "relative_path",
+    "label",
+    "grade",
+    "split",
+    "source_dataset",
+    "sha256",
+    "group_id",
+    "mapping_rule"
+  ],
+  "scope": "train/val metadata only",
+  "source_grade_counts": [
+    {
+      "source": "APTOS_2019",
+      "split": "train",
+      "grade": 0,
+      "n": 1411
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "train",
+      "grade": 1,
+      "n": 278
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "train",
+      "grade": 2,
+      "n": 726
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "train",
+      "grade": 3,
+      "n": 137
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "train",
+      "grade": 4,
+      "n": 210
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "val",
+      "grade": 0,
+      "n": 156
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "val",
+      "grade": 1,
+      "n": 29
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "val",
+      "grade": 2,
+      "n": 91
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "val",
+      "grade": 3,
+      "n": 18
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "val",
+      "grade": 4,
+      "n": 26
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": 0,
+      "n": 1592
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": 1,
+      "n": 179
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": 2,
+      "n": 1274
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": 3,
+      "n": 73
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "grade": 4,
+      "n": 265
+    },
+    {
+      "source": "DeepDRiD_regular_train",
+      "split": "train",
+      "grade": 0,
+      "n": 126
+    },
+    {
+      "source": "DeepDRiD_regular_train",
+      "split": "train",
+      "grade": 1,
+      "n": 46
+    },
+    {
+      "source": "DeepDRiD_regular_train",
+      "split": "train",
+      "grade": 2,
+      "n": 78
+    },
+    {
+      "source": "DeepDRiD_regular_train",
+      "split": "train",
+      "grade": 3,
+      "n": 84
+    },
+    {
+      "source": "DeepDRiD_regular_train",
+      "split": "train",
+      "grade": 4,
+      "n": 32
+    },
+    {
+      "source": "EyePACS",
+      "split": "train",
+      "grade": 0,
+      "n": 14683
+    },
+    {
+      "source": "EyePACS",
+      "split": "train",
+      "grade": 1,
+      "n": 1404
+    },
+    {
+      "source": "EyePACS",
+      "split": "train",
+      "grade": 2,
+      "n": 2978
+    },
+    {
+      "source": "EyePACS",
+      "split": "train",
+      "grade": 3,
+      "n": 467
+    },
+    {
+      "source": "EyePACS",
+      "split": "train",
+      "grade": 4,
+      "n": 455
+    },
+    {
+      "source": "EyePACS",
+      "split": "val",
+      "grade": 0,
+      "n": 1838
+    },
+    {
+      "source": "EyePACS",
+      "split": "val",
+      "grade": 1,
+      "n": 180
+    },
+    {
+      "source": "EyePACS",
+      "split": "val",
+      "grade": 2,
+      "n": 371
+    },
+    {
+      "source": "EyePACS",
+      "split": "val",
+      "grade": 3,
+      "n": 62
+    },
+    {
+      "source": "EyePACS",
+      "split": "val",
+      "grade": 4,
+      "n": 58
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "train",
+      "grade": 0,
+      "n": 11763
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "train",
+      "grade": 1,
+      "n": 1124
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "train",
+      "grade": 2,
+      "n": 2387
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "train",
+      "grade": 3,
+      "n": 370
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "train",
+      "grade": 4,
+      "n": 367
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "val",
+      "grade": 0,
+      "n": 1496
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "val",
+      "grade": 1,
+      "n": 141
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "val",
+      "grade": 2,
+      "n": 297
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "val",
+      "grade": 3,
+      "n": 50
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "val",
+      "grade": 4,
+      "n": 45
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": 0,
+      "n": 5163
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": 1,
+      "n": 1033
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": 2,
+      "n": 1573
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": 3,
+      "n": 482
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "grade": 4,
+      "n": 543
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": 0,
+      "n": 660
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": 1,
+      "n": 134
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": 2,
+      "n": 199
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": 3,
+      "n": 57
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "grade": 4,
+      "n": 67
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "train",
+      "grade": 0,
+      "n": 363
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "train",
+      "grade": 1,
+      "n": 378
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "train",
+      "grade": 2,
+      "n": 361
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "train",
+      "grade": 3,
+      "n": 352
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "train",
+      "grade": 4,
+      "n": 362
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "val",
+      "grade": 0,
+      "n": 46
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "val",
+      "grade": 1,
+      "n": 49
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "val",
+      "grade": 2,
+      "n": 42
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "val",
+      "grade": 3,
+      "n": 46
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "val",
+      "grade": 4,
+      "n": 45
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "train",
+      "grade": 0,
+      "n": 341
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "train",
+      "grade": 1,
+      "n": 6
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "train",
+      "grade": 3,
+      "n": 20
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "train",
+      "grade": 4,
+      "n": 44
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "val",
+      "grade": 0,
+      "n": 31
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "val",
+      "grade": 3,
+      "n": 1
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "val",
+      "grade": 4,
+      "n": 6
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "train",
+      "grade": 0,
+      "n": 875
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "train",
+      "grade": 1,
+      "n": 149
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "train",
+      "grade": 2,
+      "n": 402
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "train",
+      "grade": 3,
+      "n": 78
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "train",
+      "grade": 4,
+      "n": 120
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "val",
+      "grade": 0,
+      "n": 102
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "val",
+      "grade": 1,
+      "n": 16
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "val",
+      "grade": 2,
+      "n": 52
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "val",
+      "grade": 3,
+      "n": 7
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "val",
+      "grade": 4,
+      "n": 15
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "train",
+      "grade": 0,
+      "n": 785
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "train",
+      "grade": 1,
+      "n": 148
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "train",
+      "grade": 2,
+      "n": 393
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "train",
+      "grade": 3,
+      "n": 77
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "train",
+      "grade": 4,
+      "n": 119
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "val",
+      "grade": 0,
+      "n": 94
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "val",
+      "grade": 1,
+      "n": 16
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "val",
+      "grade": 2,
+      "n": 51
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "val",
+      "grade": 3,
+      "n": 7
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "val",
+      "grade": 4,
+      "n": 15
+    }
+  ],
+  "group_field_presence": [
+    {
+      "source": "APTOS_2019",
+      "split": "train",
+      "present": true,
+      "n": 2762
+    },
+    {
+      "source": "APTOS_2019",
+      "split": "val",
+      "present": true,
+      "n": 320
+    },
+    {
+      "source": "DDR_official_train",
+      "split": "train",
+      "present": true,
+      "n": 3383
+    },
+    {
+      "source": "DeepDRiD_regular_train",
+      "split": "train",
+      "present": true,
+      "n": 366
+    },
+    {
+      "source": "EyePACS",
+      "split": "train",
+      "present": true,
+      "n": 19987
+    },
+    {
+      "source": "EyePACS",
+      "split": "val",
+      "present": true,
+      "n": 2509
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "train",
+      "present": true,
+      "n": 16011
+    },
+    {
+      "source": "EyePACS_cropped",
+      "split": "val",
+      "present": true,
+      "n": 2029
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "train",
+      "present": true,
+      "n": 8794
+    },
+    {
+      "source": "MMRDR_CFP",
+      "split": "val",
+      "present": true,
+      "n": 1117
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "train",
+      "present": true,
+      "n": 1816
+    },
+    {
+      "source": "Moredataset3_Dataset2",
+      "split": "val",
+      "present": true,
+      "n": 228
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "train",
+      "present": true,
+      "n": 411
+    },
+    {
+      "source": "archive1_class_copy",
+      "split": "val",
+      "present": true,
+      "n": 38
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "train",
+      "present": true,
+      "n": 1624
+    },
+    {
+      "source": "archive_augmented_resized_V2",
+      "split": "val",
+      "present": true,
+      "n": 192
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "train",
+      "present": true,
+      "n": 1522
+    },
+    {
+      "source": "archive_dr_unified_v2",
+      "split": "val",
+      "present": true,
+      "n": 183
+    }
+  ],
+  "group_field_note": "Presence of group_id does not establish patient identity.",
+  "mapping_rule_counts": {
+    "APTOS train.csv diagnosis: identity 0-4": 3082,
+    "EyePACS cropped and original CSV level: identity 0-4": 18040,
+    "EyePACS trainLabels.csv level: identity 0-4": 22496,
+    "Inherited APTOS_2019 annotation grade 0-4": 3752,
+    "MMRDR CFP grade: 0 No DR, 1 mild NPDR, 2 moderate NPDR, 3 severe NPDR, 4 PDR": 9911,
+    "Inherited EyePACS annotation grade 0-4": 2262,
+    "Prior D1 intake: official source grade 0-4; train only": 3749
+  },
+  "evidence": {
+    "development": {
+      "sha256": "969ab8a5a08cd95c633eb139d820cd5b732d1145ab644aba8520755e5c2ee05f",
+      "metrics": {
+        "total": 6616,
+        "confusion": [
+          [
+            4784,
+            204
+          ],
+          [
+            347,
+            1281
+          ]
+        ],
+        "by_grade": {
+          "0": {
+            "n": 4423,
+            "errors": 78
+          },
+          "1": {
+            "n": 565,
+            "errors": 126
+          },
+          "2": {
+            "n": 1103,
+            "errors": 315
+          },
+          "3": {
+            "n": 248,
+            "errors": 20
+          },
+          "4": {
+            "n": 277,
+            "errors": 12
+          }
+        },
+        "accuracy": 0.9167170495767836,
+        "sensitivity": 0.7868550368550369,
+        "specificity": 0.9591018444266239,
+        "roc_auc": 0.9563113019157525
+      },
+      "source_grade": {
+        "EyePACS_cropped": {
+          "0": {
+            "n": 1496,
+            "errors": 29
+          },
+          "4": {
+            "n": 45,
+            "errors": 2
+          },
+          "2": {
+            "n": 297,
+            "errors": 102
+          },
+          "1": {
+            "n": 141,
+            "errors": 9
+          },
+          "3": {
+            "n": 50,
+            "errors": 7
+          }
+        },
+        "EyePACS": {
+          "0": {
+            "n": 1838,
+            "errors": 40
+          },
+          "2": {
+            "n": 371,
+            "errors": 140
+          },
+          "3": {
+            "n": 62,
+            "errors": 9
+          },
+          "1": {
+            "n": 180,
+            "errors": 17
+          },
+          "4": {
+            "n": 58,
+            "errors": 4
+          }
+        },
+        "archive1_class_copy": {
+          "0": {
+            "n": 31,
+            "errors": 0
+          },
+          "4": {
+            "n": 6,
+            "errors": 0
+          },
+          "3": {
+            "n": 1,
+            "errors": 0
+          }
+        },
+        "APTOS_2019": {
+          "0": {
+            "n": 156,
+            "errors": 0
+          },
+          "1": {
+            "n": 29,
+            "errors": 14
+          },
+          "3": {
+            "n": 18,
+            "errors": 0
+          },
+          "4": {
+            "n": 26,
+            "errors": 2
+          },
+          "2": {
+            "n": 91,
+            "errors": 8
+          }
+        },
+        "MMRDR_CFP": {
+          "0": {
+            "n": 660,
+            "errors": 5
+          },
+          "4": {
+            "n": 67,
+            "errors": 3
+          },
+          "1": {
+            "n": 134,
+            "errors": 59
+          },
+          "2": {
+            "n": 199,
+            "errors": 49
+          },
+          "3": {
+            "n": 57,
+            "errors": 1
+          }
+        },
+        "Moredataset3_Dataset2": {
+          "0": {
+            "n": 46,
+            "errors": 2
+          },
+          "1": {
+            "n": 49,
+            "errors": 13
+          },
+          "4": {
+            "n": 45,
+            "errors": 1
+          },
+          "2": {
+            "n": 42,
+            "errors": 8
+          },
+          "3": {
+            "n": 46,
+            "errors": 3
+          }
+        },
+        "archive_dr_unified_v2": {
+          "2": {
+            "n": 51,
+            "errors": 5
+          },
+          "0": {
+            "n": 94,
+            "errors": 0
+          },
+          "3": {
+            "n": 7,
+            "errors": 0
+          },
+          "1": {
+            "n": 16,
+            "errors": 6
+          },
+          "4": {
+            "n": 15,
+            "errors": 0
+          }
+        },
+        "archive_augmented_resized_V2": {
+          "2": {
+            "n": 52,
+            "errors": 3
+          },
+          "0": {
+            "n": 102,
+            "errors": 2
+          },
+          "1": {
+            "n": 16,
+            "errors": 8
+          },
+          "4": {
+            "n": 15,
+            "errors": 0
+          },
+          "3": {
+            "n": 7,
+            "errors": 0
+          }
+        }
+      }
+    },
+    "overlap": {
+      "sha256": "8eb105b07a7e64ff0c69bacf3f5f16019a3fc97c2262dda562927ecee66ab58b",
+      "verified_pair_rows": 2267,
+      "unique_linked_mmrdr_development_rows": 264,
+      "cross_split_grade_disagreement_pairs": 38,
+      "cross_split_binary_disagreement_pairs": 25,
+      "development_errors": [
+        {
+          "link": "linked",
+          "grade": "1",
+          "n": 26,
+          "errors": 11
+        },
+        {
+          "link": "linked",
+          "grade": "2",
+          "n": 62,
+          "errors": 14
+        },
+        {
+          "link": "unlinked",
+          "grade": "1",
+          "n": 108,
+          "errors": 48
+        },
+        {
+          "link": "unlinked",
+          "grade": "2",
+          "n": 137,
+          "errors": 35
+        }
+      ]
+    },
+    "pairs": {
+      "sha256": "90883fe0afe089fdcbaa102a889326bf3d9d07d59cb4efc3f06ad926b2d9c6bf",
+      "pairs": {
+        "hash_candidate_pairs": 2535,
+        "verified_pairs": 2267,
+        "exact_cache_pairs": 0,
+        "cross_split_pairs": 264,
+        "grade_disagreement_pairs": 333,
+        "binary_disagreement_pairs": 207,
+        "rejected_pixel_pairs": 268,
+        "grade_1_or_2_involved_pairs": 912
+      },
+      "grade_1_2_disagreements": {
+        "1 vs 0": 71,
+        "2 vs 1": 168,
+        "2 vs 0": 36,
+        "2 vs 3": 29,
+        "3 vs 2": 4,
+        "1 vs 2": 1,
+        "2 vs 4": 5,
+        "4 vs 1": 1
+      }
+    }
+  },
+  "locked_test_accessed": false
+}

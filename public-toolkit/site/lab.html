@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benchmark Lab · Quasarix Retina</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="release.css"><link rel="stylesheet" href="lab.css">
+<script src="lab-ui.js" defer></script></head><body>
+<a class="skip" href="#main">Skip to lab</a>
+<header><a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span>Quasarix <b>Retina</b><small>Evidence studio</small></span></a>
+<nav aria-label="Lab navigation"><a href="index.html">Evidence studio</a><a href="#integrity">Data integrity</a></nav></header>
+<main id="main"><section class="hero lab-hero"><div><span class="hero-badge">Research only</span>
+<h1>Benchmark Lab</h1><p class="lede">Evaluate authorized, non-identifying scores in your browser. Your CSV stays on this device.</p>
+<p class="hero-task">Binary task · Reference grades 0–1 vs 2–4</p></div></section>
+<section class="section"><div class="section-heading"><h2>Evaluate a CSV</h2></div>
+<div class="card"><p>Use UTF-8 CSV with <strong>id, grade, score</strong>. Optional columns are <strong>score2, group, split, source</strong>. Use synthetic IDs only. Scores must be between 0 and 1. Blank grades or scores are excluded from metrics.</p>
+<p><a href="synthetic-example.csv" download>Download synthetic example</a> · Limit 2 MiB and 10,000 rows</p>
+<label for="file">Select a CSV</label><input id="file" type="file" accept=".csv,text/csv">
+<label for="threshold">Declared threshold (0–1)</label><input id="threshold" type="number" min="0" max="1" step="any" value="0.5">
+<div class="lab-actions"><button class="button primary" id="run" type="button">Evaluate locally</button>
+<button class="button" id="cancel" type="button" disabled>Cancel</button></div>
+<p id="status" role="status" aria-live="polite">No file selected.</p></div></section>
+<section id="results" class="section" hidden><div class="section-heading"><h2>Evaluation results</h2></div>
+<div class="card"><p class="notice">User-supplied evidence is unverified. These results do not establish clinical performance or independence.</p>
+<div id="metrics" class="metrics"></div><div id="summary"></div><div class="lab-actions">
+<button class="button" id="html" type="button">Download HTML report</button><button class="button" id="json" type="button">Download JSON</button></div></div></section>
+<section id="integrity" class="section"><div class="section-heading"><h2>Data integrity</h2></div>
+<div class="card"><p>Checks declared IDs, missing labels and scores, and groups that cross declared splits. Duplicate IDs are rejected. This cannot detect duplicate images or establish patient identity.</p>
+<pre id="integrity-result">Evaluate a CSV to see checks.</pre></div></section></main>
+<footer><span>Quasarix Retina · Research toolkit</span><span>Local computation · No uploads</span></footer></body></html>

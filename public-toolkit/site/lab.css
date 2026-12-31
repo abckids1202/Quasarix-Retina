@@ -1,0 +1,7 @@
+.lab-hero{grid-template-columns:1fr;min-height:0}
+.lab-hero h1{font-size:clamp(42px,6vw,72px)}
+.lab-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.card input{display:block;max-width:100%;margin:6px 0 16px;padding:9px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+.card label{display:block;font-weight:650}
+#integrity-result,#summary pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#summary{overflow-wrap:anywhere}

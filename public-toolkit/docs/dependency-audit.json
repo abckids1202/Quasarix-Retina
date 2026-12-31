@@ -1,0 +1,26 @@
+{
+  "scope": "Direct listed Python packages only",
+  "versions": {
+    "fastapi": "0.168.0",
+    "starlette": "1.10.0",
+    "uvicorn": "0.56.0",
+    "python-multipart": "0.0.34",
+    "Pillow": "13.0.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "onnxruntime": "1.20.1"
+  },
+  "status": "queried",
+  "vulnerability_ids": {
+    "fastapi": [],
+    "starlette": [],
+    "uvicorn": [],
+    "python-multipart": [],
+    "Pillow": [
+      "GHSA-rr9w-vmjp-9cg9"
+    ],
+    "numpy": [],
+    "scikit-learn": [],
+    "onnxruntime": []
+  }
+}
