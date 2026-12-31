@@ -23,3 +23,8 @@ The second release candidate expands group bootstrap intervals to sensitivity,
 specificity and balanced accuracy, including paired differences. The earlier
 candidate and source fingerprint were retained. A direct-package OSV query
 flagged a Pillow advisory. Private backend promotion is blocked pending review.
+
+Added a local-only declared-hash integrity audit, source-by-grade errors,
+calibration plots and subgroup intervals. Synthetic browser and Python
+comparisons passed. Repeated hashes are review signals, and no image identity
+or independence was established. Historical artifacts and D6 remain unchanged.

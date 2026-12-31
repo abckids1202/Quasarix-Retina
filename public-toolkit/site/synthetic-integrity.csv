@@ -1,0 +1,5 @@
+id,grade,score,score2,group,split,source,sha256,pixel_sha256
+demo-a,1,0.20,0.25,group-a,train,synthetic,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,
+demo-b,2,0.80,0.75,group-b,val,synthetic,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,
+demo-c,0,0.10,0.15,group-c,train,synthetic,,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+demo-d,4,0.65,0.70,group-c,val,synthetic,,

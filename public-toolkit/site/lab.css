@@ -5,3 +5,10 @@
 .card label{display:block;font-weight:650}
 #integrity-result,#summary pre{white-space:pre-wrap;overflow-wrap:anywhere}
 #summary{overflow-wrap:anywhere}
+.lab-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px;margin-top:20px}
+.lab-plot{border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.lab-plot h3{margin:0}.lab-plot p{font-size:.88rem}.lab-plot svg{display:block;width:100%;max-width:380px;margin:auto}
+.lab-plot svg text{font:10px system-ui,sans-serif;fill:var(--ink)}
+.plot-grid{stroke:var(--line);stroke-width:1}.plot-line{fill:none;stroke:var(--accent,#a34e35);stroke-width:2.5;stroke-linejoin:round}
+.plot-dot{fill:var(--accent,#a34e35)}
+#integrity-result section{margin-top:18px}

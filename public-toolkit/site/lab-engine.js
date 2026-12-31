@@ -21,7 +21,7 @@
   }
   if(quoted)throw Error('Unclosed CSV quote');
   if(field||closed||row.length)finishRow();
-  const header=lines.shift()||[], allowed=['id','grade','score','score2','group','split','source'];
+  const header=lines.shift()||[], allowed=['id','grade','score','score2','group','split','source','sha256','pixel_sha256'];
   if(new Set(header).size!==header.length||!['id','grade','score'].every(k=>header.includes(k))||header.some(k=>!allowed.includes(k)))throw Error('Invalid CSV columns');
   if(lines.length>10000)throw Error('Too many rows');
   const ids=new Set();
@@ -40,12 +40,13 @@
     out[k]=n;
    }
    for(const k of ['group','split','source']){out[k]=r[k]||'';if(out[k].length>128)throw Error('Metadata too long')}
+   for(const k of ['sha256','pixel_sha256']){out[k]=(r[k]||'').toLowerCase();if(out[k]&&!/^[0-9a-f]{64}$/.test(out[k]))throw Error('Invalid declared SHA-256')}
    return out;
   });
  }
  function calculate(rows,t=.5,key='score'){
   if(!Number.isFinite(t)||t<0||t>1||!['score','score2'].includes(key))throw Error('Invalid threshold or score column');
-  const cm=[[0,0],[0,0]], grades={},sources={},histogram=Array(10).fill(0),bins={},pairs=[];
+  const cm=[[0,0],[0,0]], grades={},sources={},sourceGrades=Object.create(null),histogram=Array(10).fill(0),bins={},pairs=[];
   for(const r of rows){
    if(r.grade===null||r[key]===null)continue;
    const y=Number(r.grade>=2),s=r[key],p=Number(s>=t),bin=Math.min(Math.floor(s*10),9);
@@ -55,6 +56,9 @@
     if(!Object.hasOwn(table,k))Object.defineProperty(table,k,{value:{n:0,errors:0},enumerable:true,writable:true});
     table[k].n++;table[k].errors+=Number(y!==p);
    }
+   const source=r.source||'unspecified';
+   if(!Object.hasOwn(sourceGrades,source))sourceGrades[source]=Object.create(null);
+   const cell=sourceGrades[source][r.grade]??={n:0,errors:0};cell.n++;cell.errors+=Number(y!==p);
   }
   const [[tn,fp],[fn,tp]]=cm,n=pairs.length,pos=tp+fn,neg=tn+fp;
   const sensitivity=ratio(tp,pos),specificity=ratio(tn,neg);
@@ -74,15 +78,29 @@
    coverage:ratio(n,rows.length),threshold:t,confusion:cm,accuracy:ratio(tp+tn,n),
    sensitivity,specificity,balanced_accuracy:sensitivity===null||specificity===null?null:(sensitivity+specificity)/2,
    precision:ratio(tp,tp+fp),f1:ratio(2*tp,2*tp+fp+fn),roc_auc,average_precision,
-   brier:n?pairs.reduce((a,[y,s])=>a+(s-y)**2,0)/n:null,by_grade:grades,by_source:sources,histogram,
+   brier:n?pairs.reduce((a,[y,s])=>a+(s-y)**2,0)/n:null,by_grade:grades,by_source:sources,by_source_grade:sourceGrades,histogram,
+   ece_10_bin:n?Object.values(bins).reduce((a,v)=>a+v.length/n*Math.abs(v.reduce((z,x)=>z+x[1],0)/v.length-v.reduce((z,x)=>z+x[0],0)/v.length),0):null,
    reliability:Object.entries(bins).map(([k,v])=>({bin:Number(k),n:v.length,
     mean_score:v.reduce((a,x)=>a+x[1],0)/v.length,positive_fraction:v.reduce((a,x)=>a+x[0],0)/v.length})),roc,pr};
  }
  function integrity(rows){
   const groups=new Map();for(const r of rows)if(r.group&&r.split){if(!groups.has(r.group))groups.set(r.group,new Set());groups.get(r.group).add(r.split)}
+  function hashAudit(key){
+   const buckets=new Map();let count=0;
+   for(const r of rows)if(r[key]){count++;if(!buckets.has(r[key]))buckets.set(r[key],[]);buckets.get(r[key]).push(r)}
+   const repeated=[...buckets.values()].filter(v=>v.length>1);
+   const distinct=(v,f)=>new Set(v.map(f).filter(x=>x!==null&&x!=='')).size;
+   return {status:count?'available':'unavailable',rows_with_hash:count,repeated_groups:repeated.length,
+    rows_in_repeated_groups:repeated.reduce((a,v)=>a+v.length,0),
+    groups_crossing_splits:repeated.filter(v=>distinct(v,r=>r.split)>1).length,
+    groups_conflicting_grades:repeated.filter(v=>distinct(v,r=>r.grade)>1).length,
+    groups_conflicting_binary_labels:repeated.filter(v=>distinct(v,r=>r.grade===null?null:Number(r.grade>=2))>1).length};
+  }
   return {rows:rows.length,missing_grade:rows.filter(r=>r.grade===null).length,
    missing_score:rows.filter(r=>r.score===null).length,groups_crossing_splits:[...groups.values()].filter(s=>s.size>1).length,
-   rows_without_group:rows.filter(r=>!r.group).length,duplicate_ids:0,scope:'Declared IDs and groups only; image duplication is not checked.'};
+   rows_without_group:rows.filter(r=>!r.group).length,rows_without_split:rows.filter(r=>!r.split).length,
+   declared_hashes:{sha256:hashAudit('sha256'),pixel_sha256:hashAudit('pixel_sha256')},
+   duplicate_ids:0,scope:'Declared metadata only; hashes are not computed or verified from images. Similarity and patient identity are not checked.'};
  }
  function interval(rows,t=.5,seed=42,paired=false,draws=500){
   const groups=new Map();
@@ -124,7 +142,8 @@
    interval:intervals.accuracy.interval,metric_intervals:intervals,draws,seed,groups:blocks.length,unit:'declared group'};
  }
  function evaluate(text,t=.5){
-  const rows=csv(text),result={metrics:calculate(rows,t),integrity:integrity(rows),accuracy_interval:interval(rows,t)};
+  const rows=csv(text),result={metrics:calculate(rows,t),integrity:integrity(rows),accuracy_interval:interval(rows,t),
+   subgroup_intervals:subgroupIntervals(rows,t)};
   if(rows.some(r=>r.score2!==null)){
    if(rows.some(r=>r.grade!==null&&(r.score===null||r.score2===null)))throw Error('Comparison requires both scores on every labeled row');
    result.model2=calculate(rows,t,'score2');result.paired_accuracy_interval=interval(rows,t,42,true);
@@ -132,6 +151,15 @@
     .map(k=>[k,result.model2[k]===null||result.metrics[k]===null?null:result.model2[k]-result.metrics[k]]));
   }
   return result;
+ }
+ function subgroupIntervals(rows,t=.5){
+  const usable=rows.filter(r=>r.grade!==null&&r.score!==null),sources=[...new Set(usable.map(r=>r.source||'unspecified'))].sort();
+  if(sources.length>10)return {status:'unavailable',reason:'More than 10 sources; use a smaller declared cohort'};
+  const groups=[];
+  function add(kind,value,sub){if(sub.length)groups.push({kind,value,n:sub.length,interval:interval(sub,t,42,false,200)})}
+  for(let g=0;g<5;g++)add('grade',String(g),usable.filter(r=>r.grade===g));
+  for(const s of sources)add('source',s,usable.filter(r=>(r.source||'unspecified')===s));
+  return {status:'complete',groups};
  }
  const api={csv,calculate,integrity,interval,evaluate};root.QuasarixLab=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof self!=='undefined'?self:globalThis);

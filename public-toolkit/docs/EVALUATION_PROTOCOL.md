@@ -39,3 +39,20 @@ Run once, retain hashes and the complete report, and record deviations.
 The CLI supports `--draws 5000` for accuracy, sensitivity, specificity and
 balanced accuracy group intervals. The browser uses 500 draws. The external
 analysis still requires cohort approval and verification of patient grouping.
+
+## Toolkit interpretation
+
+The browser and CLI use the same binary definition and score threshold rule
+(`score >= threshold`). Average precision is stepwise, not trapezoidal PR area.
+Reliability bins are ten equal-width score bins; ECE is the sample-weighted
+absolute difference between mean score and observed positive fraction per bin.
+ECE depends on binning and sample composition. Raw scores are not validated
+probabilities. Subgroup intervals resample declared groups within each subgroup
+with at most 200 draws; these descriptive intervals can be unstable for small
+groups. Without complete grouping, intervals are unavailable. A group need not
+represent a patient.
+
+Optional `sha256` and `pixel_sha256` columns are user-declared hashes. The tool
+reports repeated values, split crossings and grade/binary disagreements without
+changing any labels. It does not inspect images or detect near duplicates.
+Missing split metadata prevents a complete split-overlap audit.

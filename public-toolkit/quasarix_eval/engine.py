@@ -49,7 +49,7 @@ def parse_csv(data):
         fields = reader.fieldnames or []
         if len(fields) != len(set(fields)) or not {"id", "grade", "score"} <= set(fields):
             raise ValueError("Unique id, grade and score columns are required")
-        if set(fields) - {"id", "grade", "score", "score2", "group", "split", "source"}:
+        if set(fields) - {"id", "grade", "score", "score2", "group", "split", "source", "sha256", "pixel_sha256"}:
             raise ValueError("Unsupported columns")
         rows, ids = [], set()
         for row in reader:
@@ -78,6 +78,11 @@ def parse_csv(data):
                 value = row.get(name, "").strip()
                 if len(value) > 128:
                     raise ValueError("Metadata field exceeds 128 characters")
+                item[name] = value
+            for name in ("sha256", "pixel_sha256"):
+                value = row.get(name, "").strip().lower()
+                if value and not re.fullmatch(r"[0-9a-f]{64}", value):
+                    raise ValueError("Invalid declared SHA-256")
                 item[name] = value
             rows.append(item)
         return rows
@@ -119,7 +124,7 @@ def calculate(rows, threshold=0.5, score_key="score"):
         raise ValueError("Invalid score column")
     eligible = [r for r in rows if r["grade"] is not None and r[score_key] is not None]
     cm = [[0, 0], [0, 0]]
-    grades, sources = {}, {}
+    grades, sources, source_grades = {}, {}, {}
     pairs = []
     histogram = [0] * 10
     bins = defaultdict(list)
@@ -134,6 +139,9 @@ def calculate(rows, threshold=0.5, score_key="score"):
             cell = table.setdefault(key, {"n": 0, "errors": 0})
             cell["n"] += 1
             cell["errors"] += int(y != pred)
+        cell = source_grades.setdefault(r["source"] or "unspecified", {}).setdefault(str(r["grade"]), {"n": 0, "errors": 0})
+        cell["n"] += 1
+        cell["errors"] += int(y != pred)
     (tn, fp), (fn, tp) = cm
     n = len(eligible)
     sens, spec = ratio(tp, tp + fn), ratio(tn, tn + fp)
@@ -150,7 +158,8 @@ def calculate(rows, threshold=0.5, score_key="score"):
         "precision": ratio(tp, tp + fp), "f1": ratio(2 * tp, 2 * tp + fp + fn),
         "roc_auc": auc, "average_precision": ap,
         "brier": sum((s-y)**2 for y, s in pairs) / n if n else None,
-        "by_grade": grades, "by_source": sources, "histogram": histogram,
+        "by_grade": grades, "by_source": sources, "by_source_grade": source_grades, "histogram": histogram,
+        "ece_10_bin": sum(len(v)/n * abs(sum(s for _, s in v)/len(v) - sum(y for y, _ in v)/len(v)) for v in bins.values()) if n else None,
         "reliability": [{"bin": k, "n": len(v), "mean_score": sum(s for _, s in v)/len(v),
                          "positive_fraction": sum(y for y, _ in v)/len(v)} for k, v in sorted(bins.items())],
         "roc": roc, "pr": pr,
@@ -162,11 +171,24 @@ def integrity(rows):
     for r in rows:
         if r["group"] and r["split"]:
             groups[r["group"]].add(r["split"])
+    def hash_audit(key):
+        buckets = defaultdict(list)
+        for r in rows:
+            if r[key]:
+                buckets[r[key]].append(r)
+        repeated = [v for v in buckets.values() if len(v) > 1]
+        return {"status": "available" if buckets else "unavailable", "rows_with_hash": sum(map(len, buckets.values())),
+                "repeated_groups": len(repeated), "rows_in_repeated_groups": sum(map(len, repeated)),
+                "groups_crossing_splits": sum(len({r["split"] for r in v if r["split"]}) > 1 for v in repeated),
+                "groups_conflicting_grades": sum(len({r["grade"] for r in v if r["grade"] is not None}) > 1 for v in repeated),
+                "groups_conflicting_binary_labels": sum(len({r["grade"] >= 2 for r in v if r["grade"] is not None}) > 1 for v in repeated)}
     return {"rows": len(rows), "missing_grade": sum(r["grade"] is None for r in rows),
             "missing_score": sum(r["score"] is None for r in rows),
             "groups_crossing_splits": sum(len(s) > 1 for s in groups.values()),
             "rows_without_group": sum(not r["group"] for r in rows),
-            "duplicate_ids": 0, "scope": "Declared IDs and groups only; image duplication is not checked."}
+            "rows_without_split": sum(not r["split"] for r in rows),
+            "declared_hashes": {k: hash_audit(k) for k in ("sha256", "pixel_sha256")},
+            "duplicate_ids": 0, "scope": "Declared metadata only; hashes are not computed or verified from images. Similarity and patient identity are not checked."}
 
 
 def group_interval(rows, threshold=0.5, draws=500, seed=42, paired=False):
@@ -225,6 +247,18 @@ def group_interval(rows, threshold=0.5, draws=500, seed=42, paired=False):
             "draws": draws, "seed": seed, "groups": len(blocks), "unit": "declared group"}
 
 
+def subgroup_intervals(rows, threshold=0.5, draws=500, seed=42):
+    usable = [r for r in rows if r["grade"] is not None and r["score"] is not None]
+    sources = sorted({r["source"] or "unspecified" for r in usable}, key=lambda s: s.encode("utf-16-be"))
+    if len(sources) > 10:
+        return {"status": "unavailable", "reason": "More than 10 sources; use a smaller declared cohort"}
+    groups = [("grade", str(g), [r for r in usable if r["grade"] == g]) for g in range(5)]
+    groups += [("source", s, [r for r in usable if (r["source"] or "unspecified") == s]) for s in sources]
+    return {"status": "complete", "groups": [{"kind": kind, "value": value, "n": len(sub),
+             "interval": group_interval(sub, threshold, min(draws, 200), seed)}
+            for kind, value, sub in groups if sub]}
+
+
 def report(data, threshold=0.5, role="exploratory", model="user supplied", seed=42, sweep=False, model_sha256=None, frozen=False, draws=500):
     if role not in ROLES or not model or len(model) > 100:
         raise ValueError("Invalid role or model name")
@@ -238,7 +272,8 @@ def report(data, threshold=0.5, role="exploratory", model="user supplied", seed=
               "verification": "User-supplied labels and scores are unverified",
               "threshold": threshold, "threshold_kind": "frozen_declared" if frozen else "declared",
               "seed": seed, "integrity": integrity(rows), "metrics": calculate(rows, threshold),
-              "accuracy_interval": group_interval(rows, threshold, draws=draws, seed=seed)}
+              "accuracy_interval": group_interval(rows, threshold, draws=draws, seed=seed),
+              "subgroup_intervals": subgroup_intervals(rows, threshold, draws, seed)}
     if any(r["score2"] is not None for r in rows):
         if any(r["grade"] is not None and (r["score"] is None or r["score2"] is None) for r in rows):
             raise ValueError("Comparison requires both scores on every labeled row")

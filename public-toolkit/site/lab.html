@@ -10,18 +10,21 @@
 <h1>Benchmark Lab</h1><p class="lede">Evaluate authorized, non-identifying scores in your browser. Your CSV stays on this device.</p>
 <p class="hero-task">Binary task · Reference grades 0–1 vs 2–4</p></div></section>
 <section class="section"><div class="section-heading"><h2>Evaluate a CSV</h2></div>
-<div class="card"><p>Use UTF-8 CSV with <strong>id, grade, score</strong>. Optional columns are <strong>score2, group, split, source</strong>. Use synthetic IDs only. Scores must be between 0 and 1. Blank grades or scores are excluded from metrics.</p>
-<p><a href="synthetic-example.csv" download>Download synthetic example</a> · Limit 2 MiB and 10,000 rows</p>
+<div class="card"><p>Use UTF-8 CSV with <strong>id, grade, score</strong>. Optional columns are <strong>score2, group, split, source, sha256, pixel_sha256</strong>. Use non-identifying IDs only. Scores must be between 0 and 1. Blank grades or scores are excluded from metrics.</p>
+<p><a href="synthetic-example.csv" download>Download synthetic example</a> · <a href="synthetic-integrity.csv" download>Download synthetic integrity example</a> · Limit 2 MiB and 10,000 rows</p>
 <label for="file">Select a CSV</label><input id="file" type="file" accept=".csv,text/csv">
 <label for="threshold">Declared threshold (0–1)</label><input id="threshold" type="number" min="0" max="1" step="any" value="0.5">
+<label for="role">Declared dataset role</label><select id="role"><option value="exploratory">Exploratory</option><option value="reused_development">Reused development</option><option value="curated_demo">Curated demonstration</option><option value="independent">Independent (unverified declaration)</option></select>
+<label for="model">Model label</label><input id="model" maxlength="100" value="User supplied">
+<label for="model-hash">Model SHA-256 (optional)</label><input id="model-hash" maxlength="64" placeholder="64 hexadecimal characters">
 <div class="lab-actions"><button class="button primary" id="run" type="button">Evaluate locally</button>
 <button class="button" id="cancel" type="button" disabled>Cancel</button></div>
 <p id="status" role="status" aria-live="polite">No file selected.</p></div></section>
 <section id="results" class="section" hidden><div class="section-heading"><h2>Evaluation results</h2></div>
 <div class="card"><p class="notice">User-supplied evidence is unverified. These results do not establish clinical performance or independence.</p>
-<div id="metrics" class="metrics"></div><div id="summary"></div><div class="lab-actions">
+<div id="metrics" class="metrics"></div><div id="summary"></div><div id="lab-charts" class="lab-charts"></div><div class="lab-actions">
 <button class="button" id="html" type="button">Download HTML report</button><button class="button" id="json" type="button">Download JSON</button></div></div></section>
 <section id="integrity" class="section"><div class="section-heading"><h2>Data integrity</h2></div>
-<div class="card"><p>Checks declared IDs, missing labels and scores, and groups that cross declared splits. Duplicate IDs are rejected. This cannot detect duplicate images or establish patient identity.</p>
-<pre id="integrity-result">Evaluate a CSV to see checks.</pre></div></section></main>
+<div class="card"><p>Checks declared IDs, missing labels and scores, group split overlap, and repeated supplied hashes. Duplicate IDs are rejected. Hashes are not computed from images here. Similarity and patient identity cannot be established from this CSV.</p>
+<div id="integrity-result" aria-live="polite">Evaluate a CSV to see checks.</div></div></section></main>
 <footer><span>Quasarix Retina · Research toolkit</span><span>Local computation · No uploads</span></footer></body></html>

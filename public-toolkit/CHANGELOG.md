@@ -12,3 +12,6 @@
 - Added provenance reconciliation, candidate review and an approval-gated
   external evaluation protocol.
 - Preserved the V1.1 release, original runs and frozen model.
+- Added declared-hash overlap and label-disagreement checks, source-by-grade
+  errors, subgroup intervals, calibration metrics and browser plots.
+- Added a synthetic integrity fixture and declared report metadata in the lab.

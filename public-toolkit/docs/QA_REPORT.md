@@ -48,3 +48,13 @@ Browser tests exercise the local preview, not a hosted deployment or
 operating-system network outage. The public ZIP is verified separately against
 its manifest. A physical-device accessibility review remains open.
 The staged private service has no production or clinical release approval.
+
+## Toolkit refinement · 2026-12-31
+
+The staged suite passed 15 tests. Browser and Python outputs matched on
+synthetic fixtures including repeated declared hashes, conflicting grades,
+split crossings and missing groups. Known-answer metrics were compared with
+scikit-learn. The browser workflow passed at 1440, 390 and 320 pixels, including
+the synthetic integrity example, role metadata, downloads and invalid input.
+No image hashes were computed by the browser. No external or locked-test
+inference was run. The private backend remains unpromoted.

@@ -24,10 +24,17 @@ python -m quasarix_eval .\site\synthetic-example.csv --output .\example-report.j
 ```
 
 Output files must be new. CSV columns are `id,grade,score` with optional
-`score2,group,split,source`. Use synthetic or non-identifying IDs and source
+`score2,group,split,source,sha256,pixel_sha256`. Use synthetic or non-identifying IDs and source
 names. Grades are 0–4 or blank and scores are 0–1 or blank. Limit 2 MiB and
 10,000 rows. Two scores must be aligned for every labeled row when comparing.
 Use `python -m quasarix_eval --help` for options.
+
+The lab shows ROC/PR, reliability, Brier score, 10-bin calibration error and
+source-by-grade errors. Declared group IDs enable bootstrap intervals; subgroup
+intervals use up to 200 draws and require at least two complete groups. Declared
+SHA-256 columns can flag repeated hashes and split or label disagreements.
+The lab does not read images or verify hashes, patient identity, or independence.
+Try `site/synthetic-integrity.csv` for a deliberately conflicting synthetic example.
 
 ## Verify
 
